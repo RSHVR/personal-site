@@ -52,7 +52,7 @@
 		"@supabase/supabase-js": "^2.88.0",
 		"cohere-ai": "^7.20.0",
 		"drizzle-orm": "^0.40.0",
-		"embeddable-chatbot": "github:RSHVR/embeddable-chatbot",
+		"embeddable-chatbot": "github:RSHVR/embeddable-chatbot#d694ab772a75134b88ba92fbe506b43b4775b385",
 		"postgres": "^3.4.5",
 		"resend": "^6.6.0",
 		"sveltekit-superforms": "^2.29.1",

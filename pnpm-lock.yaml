@@ -21,7 +21,7 @@ importers:
         specifier: ^0.40.0
         version: 0.40.1(@cloudflare/workers-types@4.20251216.0)(gel@2.2.0)(postgres@3.4.7)
       embeddable-chatbot:
-        specifier: github:RSHVR/embeddable-chatbot
+        specifier: github:RSHVR/embeddable-chatbot#d694ab772a75134b88ba92fbe506b43b4775b385
         version: https://codeload.github.com/RSHVR/embeddable-chatbot/tar.gz/d694ab772a75134b88ba92fbe506b43b4775b385(@supabase/supabase-js@2.88.0)(svelte@5.46.0)(zod@4.2.1)
       postgres:
         specifier: ^3.4.5
